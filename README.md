@@ -1,8 +1,8 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:3b82f6,100:60a5fa&height=280&section=header&text=Subham%20Satapathy&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Engineering%20Leader%20%7C%20Cloud-Scale%20Systems%20Architect&descAlignY=55&descSize=22)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:3b82f6,100:60a5fa&height=280&section=header&text=Subham%20Satapathy&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=AI%20Software%20Engineer%20%7C%20Agents%20%C2%B7%20Backend%20%C2%B7%20Data%20Platform&descAlignY=55&descSize=22)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=800&lines=Software+Engineering+Leader;3%2B+Years+Building+Cloud-Scale+Systems;Delivered+4x+Runtime+Reduction+on+Billion-Scale+Workloads;Expert+in+Spark%2C+Scala%2C+Python%2C+and+LLM+Automation" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=800&lines=Senior+Software+Engineer;Building+AI+Agents+%26+Data+Platforms;4%C3%97+Spark+Optimization+on+Billion-Scale+Data;Spark+%C2%B7+LangChain+%C2%B7+LangGraph+%C2%B7+AWS+%C2%B7+Python" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subhamumd/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satapathypro@gmail.com)
@@ -13,15 +13,15 @@
 
 ---
 
-## 🎯 Executive Summary
+## About
 
-Senior Software Engineer with **3+ years of proven impact** building production-grade distributed systems, cloud-scale data pipelines, and intelligent automation frameworks. Currently driving technical excellence at **Rokt**, where I optimized billion-scale Spark workloads to deliver **4× runtime reduction** and architected end-to-end observability systems serving mission-critical pipelines.
+Senior Software Engineer with **3+ years** building production-grade distributed systems, cloud-scale data pipelines, and AI-powered automation. Currently at **Rokt**, where I optimized billion-scale Spark workloads to deliver a **4× runtime reduction** and built end-to-end observability infrastructure for mission-critical pipelines.
 
-**Strategic technical leadership** across the full stack—from Spark/Scala data engineering and AWS infrastructure automation to agentic AI systems powered by LLMs. Delivered measurable business value through performance optimization, operational excellence, and strategic platform initiatives that scale.
+I work across the full stack — Spark/Scala data engineering, AWS infrastructure, agentic LLM systems, and backend services — focused on systems that are fast, observable, and built to scale.
 
 <div align="center">
 
-### 📊 Leadership Impact Dashboard
+### 📊 Impact
 
 | **Metric** | **Achievement** |
 |:-----------|:----------------|
@@ -36,19 +36,11 @@ Senior Software Engineer with **3+ years of proven impact** building production-
 
 ---
 
-## 💼 Leadership Philosophy
-
-> **"Engineering leadership is measured not by lines of code written, but by systems scaled, teams empowered, and business value delivered."**
-
-I lead through **technical excellence**, **strategic thinking**, and **operational rigor**. My approach combines deep systems expertise with business acumen—optimizing for long-term platform health while delivering immediate measurable impact. I believe the best engineering leaders are force multipliers who build robust architectures, mentor teams through complexity, and translate technical decisions into business outcomes.
-
----
-
-## 🏗️ Strategic Technical Architecture
+## 🏗️ Technical Architecture
 
 ```mermaid
 mindmap
-  root((Technical Leadership))
+  root((Engineering Stack))
     Cloud Scale Systems
       Spark/Scala Pipelines
       Apache Iceberg
@@ -82,7 +74,7 @@ mindmap
 
 ```mermaid
 timeline
-    title Engineering Leadership Journey
+    title Engineering Journey
     section Foundation
     2022 : Software Engineer
          : Motorola Solutions
@@ -102,7 +94,7 @@ timeline
          : AI Growth Agent
          : SEO automation pipeline
          : 3x keyword coverage increase
-    section Technical Leadership
+    section Data & AI Engineering
     2025 : Software Engineer
          : Rokt
          : 4x Spark optimization
@@ -112,7 +104,7 @@ timeline
 
 ---
 
-## 🎖️ Strategic Impact & Business Value
+## 🎖️ Experience
 
 ### **Rokt** — Software Engineer *(July 2025 – Present)*
 
@@ -187,7 +179,7 @@ timeline
 
 ---
 
-## 🛠️ Executive Technology Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -232,16 +224,16 @@ timeline
 
 ---
 
-## 🚀 Featured Strategic Projects
+## 🚀 Featured Projects
 
 ### 1. **AI-Augmented Security Operations Center**
 *Multi-agent LLM system for threat detection and response automation*
 
 [![GitHub](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/satapathyPro/ai_soc)
 
-**Strategic Value**: Built production-grade SOC platform combining ML intrusion detection, LLM alert triage, RAG over threat intel, and attack-campaign simulation with response orchestration.
+**What it is**: Built production-grade SOC platform combining ML intrusion detection, LLM alert triage, RAG over threat intel, and attack-campaign simulation with response orchestration.
 
-**Technical Leadership**:
+**Built**:
 - Architected multi-agent framework orchestrating specialist AI agents for routing, retrieval, fact-checking, and safety validation
 - Integrated Wazuh SIEM with custom webhook receiver and alert enrichment pipeline
 - Deployed Prometheus + Grafana monitoring stack for real-time operational visibility
@@ -258,4 +250,4 @@ timeline
 
 [![GitHub](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/satapathyPro/multi-agentic-rag)
 
-**Strategic Value**: Production-grade RAG pipeline with intelligent routing, query reformulation, web search fallback, and integrated fact-checking
+**What it is**: Production-grade RAG pipeline with intelligent routing, query reformulation, web search fallback, and integrated fact-checking
